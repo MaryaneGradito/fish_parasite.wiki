@@ -13,7 +13,7 @@ and activity before and after an experimental infection in a semi-natural enviro
 This project will generate complex datasets (i.e. repeated measures of behavioral traits through time, responses following a perturbation). 
 This type of data structure could apply to researchers working on a wide range of physiological, morphological or behavioural traits.
 
-### Key File Description
+## Key File Description
 
 1. **Data_raw folder** contains 2 files:  
 a) **all_data.csv** : all the raw data collected for the Fish Parasite Project  
