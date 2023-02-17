@@ -47,7 +47,7 @@ H1: experimental infection increases activity (to counteract weakening by infect
 H2: experimental infection decreases activity (since fish are weakened by parasites)  
 
 
-## Models:
+### Models
 
 **Three-step Strategy**:
 
